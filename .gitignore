@@ -1,0 +1,29 @@
+# Segredos e variáveis locais (NUNCA versionar)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*credentials*
+
+# Python & caches
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Ambientes virtuais
+.venv/
+
+# Saídas geradas localmente (mantém apenas .gitkeep)
+edicoes/*
+!edicoes/.gitkeep
+
+# Artefatos locais de análise do grafo
+graphify-out/

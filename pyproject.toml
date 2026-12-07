@@ -1,0 +1,35 @@
+[project]
+name = "agente-palestra-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "arize-phoenix>=22.1.0",
+    "ddgs>=9.16.1",
+    "edge-tts>=7.4.2",
+    "fastapi>=0.165.0",
+    "huggingface-hub>=2.6.0",
+    "mcp>=2.3.0",
+    "opentelemetry-exporter-otlp>=1.45.2",
+    "opentelemetry-sdk>=1.45.2",
+    "pillow>=13.0.0",
+    "pydantic>=2.14.4",
+    "pydantic-ai>=2.77.0",
+    "rich>=15.0.0",
+    "uvicorn>=0.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "live: testes semânticos que executam LLMs reais (exigem Ollama ou API configurada)",
+]

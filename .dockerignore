@@ -1,0 +1,23 @@
+# Segredos e variáveis locais
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*credentials*
+
+# Ambiente virtual, cache e controle de versão
+.venv/
+.git/
+.gitignore
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Saídas geradas localmente e testes
+edicoes/
+tests/
+evals.py
